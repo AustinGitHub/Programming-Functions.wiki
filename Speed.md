@@ -1,5 +1,6 @@
 All speed functions are rounded to 4 decimals
-the variable `a` is the conversion value for all of these functions. 
+
+The variable `a` is the conversion value for all of these functions. 
 
 - Miles per hour to Kilometre per hour - `Mph2Kph(a)` 
 
