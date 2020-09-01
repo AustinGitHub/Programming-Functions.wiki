@@ -1,6 +1,6 @@
 Basic math functions are added. 
 
-`Add(a,b)` where you add two numbers together, a and b being those numbers 
+`Add(a,b)` where you add two numbers together, `a` and `b` being those numbers 
 
 `Subtract(a,b)` where you subtract two numbers together, `a` and `b` being those numbers 
 
