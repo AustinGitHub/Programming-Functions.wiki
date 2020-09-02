@@ -130,8 +130,24 @@ Nautical Mile is the Uk conversion
 - Nanometre to Nautical Mile - `Nm2NauMile(a)` (Rounded to 16 S.F.)
 <br/> 
 
-- Mile to 
+- Mile to Kilometre - `Mile2Km(a)` (Rounded to 5 S.F.)
 
+- Mile to Meter - `Mile2Meter(a)` (Rounded to 8 S.F.)
 
+- Mile to Centimetre - `Mile2Cm(a)` (Rounded to 4 S.F.)
+
+- Mile to Millimetre - `Mile2mm(a)` (Rounded to 8 S.F.)
+
+- Mile to Micrometre - `Mile2Microm(a)` (Rounded to 11 S.F.)
+
+- Mile to Nanometre - `Mile2Nm(a)` (Rounded to 16 S.F.)
+
+- Mile to Yard - `Mile2Yard(a)`
+
+- Mile to Feet - `Mile2Ft(a)`
+
+- Mile to Inches - `Mile2In(a)`
+
+- Mile to Nautical Mile - `Mile2NauMile(a)` (Rounded to 5 S.F.)
 
 
