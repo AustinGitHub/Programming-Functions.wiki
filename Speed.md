@@ -1,4 +1,4 @@
-All speed functions are rounded to 4 decimals
+All speed functions are rounded to 4 S.F.
 
 The variable `a` is the conversion value for all of these functions. 
 
