@@ -10,4 +10,4 @@ If you don't want all the functions, simply do `import 'file name'` so when you 
 
 <u><b>JavaScript</u></b>
 
-Simply add the function file that you need to your project. In your main web file or header file, add `<script type='text/javascript' src='FunctionFileName.js'></script>`. You will have to do this for each function file name. If you are using PHP you can do a separate file and put all the function scripts in there and then on your main page do `include('AllFunctions.php')` in where `AllFunctions.php` has all the JS scripts. An example will be provided in the JavaScript folder. 
+Simply add the function file that you need to your project. In your main web file or header file, add `<script type='text/javascript' src='FunctionFileName.js'></script>`. You will have to do this for each function file name. Although this may seem tedious, JavaScript doesn't take a lot of space in our folder, so it's very common to see most JS files have hundreds of functions (depending on the usage). For this project, we will separate them into their own files to make it easier. 
